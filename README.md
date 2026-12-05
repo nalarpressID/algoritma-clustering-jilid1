@@ -1,5 +1,7 @@
 # Algoritma *Clustering*: Perhitungan Manual dan Implementasi Python — Jilid 1
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24851013.svg)](https://doi.org/10.5281/zenodo.24851013)
+
 Kode Python pendamping buku **Algoritma Clustering: Perhitungan Manual dan Implementasi Python, Jilid 1: Konsep Dasar, Algoritma Klasik, dan Evaluasi Klaster** (Nalar Press Indonesia, 2026).
 
 Penulis: Febi Nur Salisah, Inggih Permana, dan Febi Yanto
@@ -38,3 +40,7 @@ python kode/bab03_kmeans.py
 Semua kode juga dapat dijalankan di Google Colab atau Kaggle dengan menyalin isi berkas ke sel notebook. Tidak ada data yang perlu diunduh: data contoh ditulis langsung di dalam kode, data sintetis dibangkitkan dengan benih acak tetap, dan data Iris tersedia di scikit-learn.
 
 Kode diuji dengan Python 3.13, NumPy 2.5, SciPy 1.18, dan scikit-learn 1.9. Versi pustaka yang berbeda dapat menghasilkan perbedaan kecil pada digit terakhir, terutama untuk algoritma yang memakai inisialisasi acak.
+
+## Sitasi
+
+Salisah, F. N., Permana, I., & Yanto, F. (2026). *Algoritma Clustering Jilid 1: Kode Python Pendamping Buku*. Zenodo. https://doi.org/10.5281/zenodo.24851013
